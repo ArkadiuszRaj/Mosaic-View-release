@@ -26,7 +26,7 @@ The packages are on the [latest release](https://github.com/ArkadiuszRaj/Mosaic-
 | Windows, portable | `mosaic-view-<version>-win64.zip` | unzip anywhere, run `mosaic-view.exe` |
 | Debian, Ubuntu | `mosaic-view_<version>_amd64.deb` | `sudo apt install ./mosaic-view_<version>_amd64.deb`; the menu entry, `mosaic-view` on the command line |
 | any Linux | `mosaic-view-<version>-x86_64.AppImage` | `chmod +x` and run it |
-| macOS (Apple silicon) | `mosaic-view-<version>-macos-arm64.tar.gz` | `tar xzf …`, then `./install.sh` in its folder (`--user`: without the password); not signed by Apple |
+| macOS (Apple silicon) | `mosaic-view-<version>-macos-arm64.zip` | Mosaic View.app: drag it into Applications; not signed by Apple, so the first time System Settings › Privacy & Security › Open Anyway. For the Terminal: `…-macos-arm64.tar.gz` with `./install.sh` |
 
 ## Updates
 
